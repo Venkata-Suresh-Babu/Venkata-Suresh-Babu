@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-label="Venkata Suresh Babu - Data Analyst portfolio banner">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#081426"/>
+      <stop offset="58%" stop-color="#102742"/>
+      <stop offset="100%" stop-color="#073f48"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#56d6f2"/>
+      <stop offset="100%" stop-color="#68e5b7"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#31c9c8" stop-opacity=".25"/>
+      <stop offset="100%" stop-color="#31c9c8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#81b8d2" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="316" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="316" rx="22" fill="url(#grid)"/>
+  <circle cx="988" cy="157" r="290" fill="url(#glow)"/>
+  <rect x="54" y="44" width="219" height="31" rx="15.5" fill="#183e50" stroke="#53d6d6" stroke-opacity=".35"/>
+  <circle cx="70" cy="59.5" r="4" fill="#6ae6c1"/>
+  <text x="85" y="65" fill="#a4e2e7" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">DATA ANALYTICS PORTFOLIO</text>
+  <text x="54" y="145" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">Venkata Suresh Babu</text>
+  <rect x="54" y="168" width="92" height="4" rx="2" fill="url(#accent)"/>
+  <text x="54" y="212" fill="#7de6e1" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600">Power BI  /  SQL  /  Excel  /  Python</text>
+  <text x="54" y="255" fill="#c8d9e7" font-family="Arial, Helvetica, sans-serif" font-size="18">From raw data to clear, actionable reporting.</text>
+  <g opacity=".82">
+    <rect x="814" y="207" width="33" height="45" rx="5" fill="#2bb8c4" opacity=".56"/>
+    <rect x="861" y="173" width="33" height="79" rx="5" fill="#30b8cb" opacity=".70"/>
+    <rect x="908" y="135" width="33" height="117" rx="5" fill="#44d1c4" opacity=".76"/>
+    <rect x="955" y="158" width="33" height="94" rx="5" fill="#5fe6bb" opacity=".76"/>
+    <rect x="1002" y="102" width="33" height="150" rx="5" fill="#7ce7ca" opacity=".85"/>
+    <rect x="1049" y="81" width="33" height="171" rx="5" fill="#70dfed" opacity=".85"/>
+    <polyline points="827,176 876,141 923,158 970,117 1019,88 1065,59" fill="none" stroke="#b6fbef" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#b6fbef" stroke="#0b2637" stroke-width="3">
+      <circle cx="827" cy="176" r="6"/><circle cx="876" cy="141" r="6"/><circle cx="923" cy="158" r="6"/><circle cx="970" cy="117" r="6"/><circle cx="1019" cy="88" r="6"/><circle cx="1065" cy="59" r="6"/>
+    </g>
+  </g>
+  <text x="810" y="281" fill="#b1d7df" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6">ANALYZE  •  VISUALIZE  •  REPORT</text>
+</svg>
