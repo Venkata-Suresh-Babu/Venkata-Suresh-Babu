@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://venkata-suresh-babu.github.io/"><img alt="View my portfolio" src="https://img.shields.io/badge/Portfolio-View%20Portfolio-006C61?style=for-the-badge" /></a>
   <a href="https://www.linkedin.com/in/venkata-suresh-babu/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:sureshbabu.pesupati2000@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get%20in%20Touch-0D9488?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/Venkata-Suresh-Babu?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/GitHub-Explore%20Projects-273449?style=for-the-badge&logo=github&logoColor=white" /></a>
