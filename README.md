@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/analytics-profile-banner.svg" alt="Venkata Suresh Babu | Data Analyst • Power BI • SQL • Excel • Python" width="100%" />
+  <img src="./assets/ai-analytics-banner.webp" alt="Venkata Suresh Babu | Data Analyst • Power BI • SQL • Excel • Python • AI powered data analysis" width="100%" />
 </p>
 
 <p align="center">
